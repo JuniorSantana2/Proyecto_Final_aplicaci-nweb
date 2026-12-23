@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materias Registradas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#203e5c">
+</head>
+<body>
+
+    <header><div class="header-inner"><div><h1>Gestor Académico</h1><p>Sistemas de Información</p></div><button type="button" id="instalar" class="secundaria" hidden>Instalar aplicación</button></div></header>
+<nav aria-label="Navegación principal"><div class="nav-inner"><a href="index.html">Inicio</a><a href="registro.html">Registrar materia</a><a aria-current="page" href="materias.html">Mis materias</a></div></nav>
+
+    <main>
+        <div class="panel-titulo"><h2>Mis materias</h2><a class="boton" href="registro.html">+ Registrar</a></div>
+
+        <div class="filtros"><div><label for="buscar">Buscar materia o docente</label><input id="buscar" type="search" placeholder="Ej. Base de Datos"></div><div><label for="filtroNivel">Nivel</label><select id="filtroNivel"><option value="">Todos</option><option>Primero</option><option>Segundo</option><option>Tercero</option><option>Cuarto</option><option>Quinto</option><option>Sexto</option><option>Séptimo</option><option>Octavo</option></select></div><div><label for="filtroEstado">Estado</label><select id="filtroEstado"><option value="">Todos</option><option>Pendiente</option><option>En curso</option><option>Aprobada</option></select></div></div><div class="panel-titulo"><span id="resultados" aria-live="polite"></span><button class="secundaria" type="button" id="recargar">Actualizar listado</button></div>
+        <div class="tabla-contenedor" tabindex="0" role="region" aria-label="Tabla de materias registradas">
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Código</th>
+                    <th scope="col">Materia</th>
+                    <th scope="col">Nivel</th>
+                    <th scope="col">Créditos</th>
+                    <th scope="col">Docente</th>
+                    <th scope="col">Estado</th><th scope="col">Acción</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaMaterias">
+            </tbody>
+        </table>
+        </div>
+
+        <p id="mensajeTabla" aria-live="polite"></p>
+    </main>
+
+    <footer>Proyecto de Desarrollo Basado en Plataformas</footer><script src="js/pwa.js"></script>
+
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>
