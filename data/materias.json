@@ -1,0 +1,23 @@
+{
+  "siguienteId": 3,
+  "materias": [
+    {
+      "id": 1,
+      "codigo": "MAT-001",
+      "nombre": "BASE DE DATOS",
+      "nivel": "Segundo",
+      "creditos": 2,
+      "docente": "ING LORENA BOWEN",
+      "estado": "Aprobada"
+    },
+    {
+      "id": 2,
+      "codigo": "MAT-002",
+      "nombre": "Desarrollo y Basado de Plataformas",
+      "nivel": "Tercero",
+      "creditos": 3,
+      "docente": "Ing. Tatiana Zambrano",
+      "estado": "En curso"
+    }
+  ]
+}
