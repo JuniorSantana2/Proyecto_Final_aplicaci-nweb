@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Materias</title>
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#203e5c">
+</head>
+<body>
+
+    <header><div class="header-inner"><div><h1>Gestor Académico</h1><p>Sistemas de Información</p></div><button type="button" id="instalar" class="secundaria" hidden>Instalar aplicación</button></div></header>
+<nav aria-label="Navegación principal"><div class="nav-inner"><a href="index.html">Inicio</a><a aria-current="page" href="registro.html">Registrar materia</a><a href="materias.html">Mis materias</a></div></nav>
+
+    <main class="form-page">
+        <h2 id="tituloFormulario">Registrar Nueva Materia</h2>
+
+        <p class="subtitulo">Completa los datos de la materia.</p><form id="formulario" class="panel">
+
+            <label for="nombre">Nombre de la materia:</label>
+            <input type="text" id="nombre" minlength="3" maxlength="60" required>
+
+            <label for="nivel">Nivel:</label>
+            <select id="nivel" required>
+                <option value="">Seleccione un nivel</option>
+                <option value="Primero">Primero</option>
+                <option value="Segundo">Segundo</option>
+                <option value="Tercero">Tercero</option>
+                <option value="Cuarto">Cuarto</option>
+                <option value="Quinto">Quinto</option>
+                <option value="Sexto">Sexto</option>
+                <option value="Séptimo">Séptimo</option>
+                <option value="Octavo">Octavo</option>
+            </select>
+
+            <label for="creditos">Créditos:</label>
+            <input type="number" id="creditos" min="1" max="20" step="1" required>
+
+            <label for="docente">Docente:</label>
+            <input type="text" id="docente" minlength="3" maxlength="60" required>
+
+            <label for="estado">Estado académico:</label><select id="estado" required><option>Pendiente</option><option>En curso</option><option>Aprobada</option></select>
+<button type="submit" id="guardar">Guardar Materia</button>
+            <a class="boton secundaria" id="cancelar" href="materias.html" hidden>Volver al listado</a>
+
+        </form>
+
+        <p id="mensaje" aria-live="polite"></p>
+    </main>
+
+    <footer>Proyecto de Desarrollo Basado en Plataformas</footer><script src="js/pwa.js"></script>
+
+    <script src="js/validaciones_registro.js"></script>
+    <script src="js/funciones.js"></script>
+</body>
+</html>
+
