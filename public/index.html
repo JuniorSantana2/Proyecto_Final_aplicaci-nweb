@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Materias</title>
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#203e5c">
+</head>
+<body>
+
+    <header><div class="header-inner"><div><h1>Gestor Académico</h1><p>Sistemas de Información</p></div><button type="button" id="instalar" class="secundaria" hidden>Instalar aplicación</button></div></header>
+<nav aria-label="Navegación principal"><div class="nav-inner"><a aria-current="page" href="index.html">Inicio</a><a href="registro.html">Registrar materia</a><a href="materias.html">Mis materias</a></div></nav>
+
+    <main>
+<section class="bienvenida"><div><h2>Mi resumen académico</h2><p>Organiza tus materias y consulta tu avance.</p></div><a class="boton" href="registro.html">+ Registrar materia</a></section>
+<section id="resumen" class="resumen" aria-label="Resumen de materias">
+<div><span>Materias registradas</span><strong id="total">—</strong></div>
+<div><span>Créditos registrados</span><strong id="creditosTotal">—</strong></div>
+<div><span>Materias aprobadas</span><strong id="aprobadas">—</strong></div>
+</section>
+<p id="mensajeResumen" aria-live="polite"></p>
+<section class="panel"><div class="panel-titulo"><h2>Materias recientes</h2><a href="materias.html">Ver todas</a></div><ul id="recientes" class="recientes"></ul></section>
+<section class="panel ayuda"><h2>Consulta sin conexión</h2><p>Instala la aplicación desde el navegador para consultar la última lista guardada. Para registrar o modificar materias, conecta con el servidor.</p><p id="estadoConexion" aria-live="polite"></p></section>
+</main>
+
+    <footer>Proyecto de Desarrollo Basado en Plataformas</footer><script src="js/pwa.js"></script>
+
+<script src="js/funciones.js"></script>
+</body>
+</html>
